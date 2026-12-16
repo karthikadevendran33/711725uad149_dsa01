@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T08:59:06Z",
+  "generated_at": "2026-12-16T09:01:18Z",
   "installation_id": "1e25c551-d0a7-4506-8d9d-68d83c06b09b",
   "integrity_flags": [],
-  "log_head_hash": "50bd37ea640d3f26b78ae31589be0786ca0e42155d21c07b20c63468df53f742",
-  "log_head_seq": 91,
-  "previous_commit": "658829f11217f060b385996350b339635ac57874",
-  "previous_snapshot_hash": "34ead4ed8a6a071bc4f33736d71df9a84665f9122c861b7e64d56c94811f1f92",
+  "log_head_hash": "442eb4dd997ead2668c95edea0b6556a241f8e4c16261ceefd8afbef5c5ec121",
+  "log_head_seq": 92,
+  "previous_commit": "b70e6117a40bbf9c1c2273b4e38da0f477b7dc5d",
+  "previous_snapshot_hash": "3a2519bfd0d2b02eb5c8ced6a25bfee00f5846d804b52b335e5318fbba7c7790",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "017e9157-f0bd-4d76-aa76-4f5b603f50da",
+  "snapshot_id": "bb2e617b-d7dc-4ddf-b74e-46aa5564491a",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -505,12 +505,12 @@
           },
           {
             "activity_id": "m5-flood-fill",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 2,
-              "score": 0
+              "score": 2
             },
-            "passed": false
+            "passed": true
           },
           {
             "activity_id": "m5-flood-fill-bfs",
@@ -591,7 +591,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 8,
+        "activities_passed": 9,
         "activities_total": 16,
         "best_assessment": null,
         "module_id": "m5-recursion-trees-grids"
@@ -707,7 +707,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 348
+    "xp_total": 354
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",
@@ -727,6 +727,7 @@
     "work/m4-binary-search/m4-first-bad.py",
     "work/m4-binary-search/m4-fix-binary-search.py",
     "work/m4-binary-search/m4-search-insert.py",
+    "work/m5-recursion-trees-grids/m5-flood-fill.py",
     "work/m5-recursion-trees-grids/m5-max-depth.py"
   ]
 }
